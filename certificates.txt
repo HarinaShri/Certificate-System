@@ -1,0 +1,24 @@
+----- DIGITAL CERTIFICATE -----
+Name: kaviya
+Course: java
+Date: 2026
+-------------------------------
+
+----- DIGITAL CERTIFICATE -----
+Name: ASHOK KUMAR
+Course: BE MECHANICAL
+Date: 2026
+-------------------------------
+
+----- DIGITAL CERTIFICATE -----
+Name: kaviya
+Course: B Tech IT
+Date: 2026
+-------------------------------
+
+----- DIGITAL CERTIFICATE -----
+Name: Kaviya A
+Course: Information Technology
+Date: 2026
+-------------------------------
+
